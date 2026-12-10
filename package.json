@@ -1,0 +1,20 @@
+{
+  "name": "leviathan-mcp",
+  "version": "0.1.0",
+  "description": "Schema-aware MCP server for inspecting, editing, validating, and simulating Leviathan (galrim-cyoa v2) CYOA projects.",
+  "type": "module",
+  "bin": {
+    "leviathan-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  }
+}
